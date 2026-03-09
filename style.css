@@ -1,0 +1,12 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+button{
+    padding: 10px;
+    background-color: blue (21, 0, 255);
+    color: blue;
+    border: none;
+}
